@@ -1,0 +1,8 @@
+{
+  "case_id": "synthetic-sensor-01",
+  "status": "complete",
+  "figures": ["demo.svg", "demo.png", "demo.pdf", "edited.svg"],
+  "sources": ["samples.csv rows 2–5", "README.md synthetic procedure and edit request", "demo-map.json"],
+  "uncertainty": [],
+  "changes": ["Recolored the existing series and updated the first title run as specified in edit-record.json"]
+}

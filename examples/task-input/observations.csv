@@ -1,0 +1,13 @@
+condition,series,signal_mV
+Dry,Reference,2.9
+Dry,Reference,3.2
+Dry,Reference,3.5
+Wet,Reference,4.7
+Wet,Reference,5.1
+Wet,Reference,5.5
+Dry,Coated,4.4
+Dry,Coated,4.6
+Dry,Coated,4.8
+Wet,Coated,5.9
+Wet,Coated,6.4
+Wet,Coated,6.9

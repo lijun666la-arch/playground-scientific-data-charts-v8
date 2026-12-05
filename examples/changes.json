@@ -1,0 +1,4 @@
+[
+  {"id": "series", "attribute": "stroke", "before": "#555555", "after": "#176888", "source": "README.md, synthetic edit request"},
+  {"id": "title", "attribute": "text_segments", "before": ["Signal", " over time"], "after": ["Instrument response", " over time"], "source": "README.md, synthetic edit request"}
+]

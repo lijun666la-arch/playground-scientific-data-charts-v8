@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="40mm" viewBox="0 0 880 400">
+  <rect id="canvas" width="880" height="400" fill="#ffffff"/>
+  <g id="plot">
+    <path id="axis" d="M90 70V320H820" fill="none" stroke="#34475a" stroke-width="3"/>
+    <path id="series" d="M100 270L400 190L780 104" fill="none" stroke="#555555" stroke-width="6"/>
+  </g>
+  <g id="labels" font-family="sans-serif" fill="#273344">
+    <text xml:space="preserve" id="title" x="90" y="48" font-size="26"><tspan font-weight="bold">Signal</tspan><tspan> over time</tspan></text>
+    <text id="xlabel" x="460" y="367" font-size="23" text-anchor="middle">Time (s)</text>
+  </g>
+</svg>

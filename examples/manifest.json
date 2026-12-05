@@ -1,0 +1,14 @@
+[
+  {
+    "path": "demo.svg",
+    "editable_text": true,
+    "required_ids": ["panel-1-s2-r5", "panel-2-edge-record"],
+    "source_map": "demo-map.json",
+    "drawing_spec": "spec.json"
+  },
+  {"path": "demo.png", "pixels": [2640, 990], "dpi": 300, "transparent": false},
+  {"path": "demo.pdf", "pages": 1, "points": [633.6, 237.6], "vector": true},
+  {"path": "demo-map.json"},
+  {"path": "edited.svg", "editable_text": true, "required_ids": ["axis", "series", "title"]},
+  {"path": "edit-record.json"}
+]

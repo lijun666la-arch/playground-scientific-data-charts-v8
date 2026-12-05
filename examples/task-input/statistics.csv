@@ -1,0 +1,5 @@
+condition,series,mean_mV,sd_mV
+Dry,Reference,3.2,0.3
+Wet,Reference,5.1,0.4
+Dry,Coated,4.6,0.2
+Wet,Coated,6.4,0.5

@@ -1,0 +1,29 @@
+{
+  "stem": "demo",
+  "title": "Illustrative sensor measurements and workflow",
+  "columns": 2,
+  "size_inches": [8.8, 3.3],
+  "dpi": 300,
+  "panels": [
+    {
+      "type": "bar", "title": "Sensor response", "xlabel": "Condition", "ylabel": "Signal (mV)",
+      "error_label": "Error bars: ±1 SD", "x_order": ["Dry", "Wet"],
+      "series": [
+        {"label": "Reference", "file": "samples.csv", "where": {"series": "Reference"}, "x": "condition", "y": "signal", "error": "sd"},
+        {"label": "Coated", "file": "samples.csv", "where": {"series": "Coated"}, "x": "condition", "y": "signal", "error": "sd"}
+      ]
+    },
+    {
+      "type": "diagram", "title": "Instrument processing",
+      "nodes": [
+        {"id": "sensor", "label": "Sensor", "x": 0.18, "y": 0.63, "source": "README.md, synthetic procedure"},
+        {"id": "reader", "label": "Reader", "x": 0.52, "y": 0.63, "source": "README.md, synthetic procedure"},
+        {"id": "table", "label": "Data table", "x": 0.84, "y": 0.63, "source": "README.md, synthetic procedure"}
+      ],
+      "edges": [
+        {"id": "signal", "from": "sensor", "to": "reader", "kind": "flow", "source": "README.md, synthetic procedure"},
+        {"id": "record", "from": "reader", "to": "table", "kind": "flow", "source": "README.md, synthetic procedure"}
+      ]
+    }
+  ]
+}

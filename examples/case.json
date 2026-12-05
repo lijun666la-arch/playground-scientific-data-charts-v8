@@ -1,0 +1,15 @@
+{
+  "case_id": "synthetic-sensor-01",
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "status", "figures", "sources", "uncertainty", "changes"],
+    "properties": {
+      "case_id": {"const": "synthetic-sensor-01"},
+      "status": {"enum": ["complete", "partial", "failed"]},
+      "figures": {"type": "array", "items": {"type": "string"}},
+      "sources": {"type": "array", "items": {"type": "string"}},
+      "uncertainty": {"type": "array", "items": {"type": "string"}},
+      "changes": {"type": "array", "items": {"type": "string"}}
+    }
+  }
+}
